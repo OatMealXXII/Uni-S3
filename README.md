@@ -23,10 +23,10 @@ This is my very first custom PCB design! As a 16-year-old IT vocational student 
 I designed this V1.0 board using **KiCad** to learn about PCB layout, DRC routing, and power delivery. It's fully open-source—feel free to use it, modify it, or give me feedback!
 
 ## 🛠️ Fabrication (How to order)
-Ready to order your own? All necessary files are included in the `production` folder:
-1. **Gerber Files:** `Gerber_Files.zip`
-2. **BOM (Bill of Materials):** `BOM.csv` (Includes LCSC Part Numbers for easy PCBA)
-3. **CPL (Position File):** `Placement.csv`
+Ready to order your own? All necessary files are included in the subfolder:
+1. **Gerber Files:** `/Universal_Controller_Gerber/Universal_Controller_Gerber.zip`
+2. **BOM (Bill of Materials):** `/Universal_Controller.csv` (Includes LCSC Part Numbers for easy PCBA)
+3. **CPL (Position File):** `/Universal_Controller_POS/Universal_Controller-top-pos.csv`
 
 Just upload these files to JLCPCB or PCBWay, and you're good to go!
 
