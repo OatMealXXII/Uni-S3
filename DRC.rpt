@@ -1,0 +1,93 @@
+** Drc report for Universal_Controller.kicad_pcb **
+** Created on 2026-02-19T13:07:44+0700 **
+
+** Found 15 DRC violations **
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(187.5000 mm, 147.0000 mm): Zone [GND] on F.Cu, priority 0
+    @(148.4125 mm, 135.5000 mm): Pad 2 [GND] of R2 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(187.5000 mm, 147.0000 mm): Zone [GND] on F.Cu, priority 0
+    @(131.7550 mm, 140.0000 mm): Pad 2 [GND] of C2 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(187.5000 mm, 147.0000 mm): Zone [GND] on F.Cu, priority 0
+    @(142.2500 mm, 138.9550 mm): Pad A12 [GND] of J1 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer B.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(187.5000 mm, 47.5000 mm): Zone [GND] on B.Cu, priority 1
+    @(102.0000 mm, 90.9600 mm): PTH pad 1 [GND] of J7
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(187.5000 mm, 147.0000 mm): Zone [GND] on F.Cu, priority 0
+    @(142.2500 mm, 138.9550 mm): Pad B1 [GND] of J1 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; 1 spokes connected to isolated island)
+    Local override; error
+    @(187.5000 mm, 147.0000 mm): Zone [GND] on F.Cu, priority 0
+    @(143.3200 mm, 139.8700 mm): PTH pad S1 [GND] of J1
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(187.5000 mm, 147.0000 mm): Zone [GND] on F.Cu, priority 0
+    @(174.5000 mm, 56.0000 mm): PTH pad 1 [GND] of J2
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(187.5000 mm, 147.0000 mm): Zone [GND] on F.Cu, priority 0
+    @(152.8625 mm, 132.0000 mm): Pad 2 [GND] of U3 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(187.5000 mm, 147.0000 mm): Zone [GND] on F.Cu, priority 0
+    @(148.4125 mm, 145.0000 mm): Pad 2 [GND] of R5 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(187.5000 mm, 147.0000 mm): Zone [GND] on F.Cu, priority 0
+    @(131.2500 mm, 57.3900 mm): Pad 1 [GND] of U1 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(187.5000 mm, 147.0000 mm): Zone [GND] on F.Cu, priority 0
+    @(148.7500 mm, 57.3900 mm): Pad 40 [GND] of U1 on F.Cu
+[starved_thermal]: Thermal relief connection to zone incomplete (layer F.Cu; zone min spoke count 2; actual 1)
+    Local override; error
+    @(187.5000 mm, 147.0000 mm): Zone [GND] on F.Cu, priority 0
+    @(135.3500 mm, 128.7000 mm): Pad 1 [GND] of U2 on F.Cu
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(87.7000 mm, 47.2000 mm): Rectangle on Edge.Cuts
+    @(184.3400 mm, 118.9450 mm): Segment of J10 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(87.7000 mm, 47.2000 mm): Rectangle on Edge.Cuts
+    @(198.3400 mm, 109.0550 mm): Segment of J10 on F.Silkscreen
+[lib_footprint_mismatch]: Footprint 'BarrelJack_SwitchcraftConxall_RAPC10U_Horizontal' does not match copy in library 'Connector_BarrelJack'.
+    Local override; warning
+    @(179.7900 mm, 114.0000 mm): Footprint J10
+
+** Found 6 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(187.5000 mm, 147.0000 mm): Zone [GND] on F.Cu, priority 0
+    @(187.5000 mm, 147.0000 mm): Zone [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(187.5000 mm, 147.0000 mm): Zone [GND] on F.Cu, priority 0
+    @(187.5000 mm, 147.0000 mm): Zone [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(187.5000 mm, 147.0000 mm): Zone [GND] on F.Cu, priority 0
+    @(187.5000 mm, 47.5000 mm): Zone [GND] on B.Cu, priority 1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(187.5000 mm, 147.0000 mm): Zone [GND] on F.Cu, priority 0
+    @(143.3200 mm, 139.8700 mm): PTH pad S1 [GND] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(143.3200 mm, 144.0500 mm): PTH pad S1 [GND] of J1
+    @(187.5000 mm, 147.0000 mm): Zone [GND] on F.Cu, priority 0
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(148.4125 mm, 135.5000 mm): Pad 2 [GND] of R2 on F.Cu
+    @(187.5000 mm, 147.0000 mm): Zone [GND] on F.Cu, priority 0
+
+** Found 0 Footprint errors **
+
+** End of Report **
